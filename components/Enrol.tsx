@@ -16,7 +16,7 @@ export default function Enrol() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold font-amiri mb-6">
+          <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold font-amiri mb-6">
             Ready to Begin Your Qur'aanic Journey?
           </h2>
         </motion.div>

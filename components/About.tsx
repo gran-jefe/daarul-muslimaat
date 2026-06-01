@@ -44,7 +44,7 @@ export default function About() {
           <h2 className="section-title text-center mb-12">About Daarul Muslimaat</h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-12 items-center">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
           {/* Text content */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -61,7 +61,7 @@ export default function About() {
           </motion.div>
 
           {/* Stats grid */}
-          <div className="grid grid-cols-3 gap-8">
+          <div className="grid grid-cols-3 gap-4 md:gap-8">
             {[
               { number: 3, label: 'Levels of Learning' },
               { number: 10, label: 'Subjects Offered', suffix: '+' },
@@ -75,11 +75,11 @@ export default function About() {
                 viewport={{ once: true }}
                 className="text-center"
               >
-                <div className="text-4xl md:text-5xl font-bold text-cyan mb-2">
+                <div className="text-3xl md:text-5xl font-bold text-cyan mb-2">
                   <AnimatedCounter target={stat.number} />
                   {stat.suffix}
                 </div>
-                <p className="text-gray-600 text-sm md:text-base">{stat.label}</p>
+                <p className="text-gray-600 text-xs md:text-base">{stat.label}</p>
               </motion.div>
             ))}
           </div>

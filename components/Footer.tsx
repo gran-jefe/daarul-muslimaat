@@ -23,7 +23,7 @@ export default function Footer() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="grid md:grid-cols-3 gap-12 mb-12"
+          className="grid md:grid-cols-3 gap-8 md:gap-12 mb-12"
         >
           {/* Brand section */}
           <div>

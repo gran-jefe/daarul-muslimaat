@@ -29,7 +29,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-screen bg-navy text-white overflow-hidden flex items-center justify-center"
+      className="relative min-h-screen bg-navy text-white overflow-hidden flex items-center justify-center pt-20 md:pt-0"
     >
       {/* Geometric pattern overlay */}
       <div className="absolute inset-0 opacity-10">
@@ -52,7 +52,7 @@ export default function Hero() {
         {/* Main heading */}
         <motion.h1
           variants={item}
-          className="text-4xl md:text-6xl font-bold font-amiri mb-6 leading-tight"
+          className="text-3xl sm:text-4xl md:text-6xl font-bold font-amiri mb-6 leading-tight"
         >
           Learn the Qur'aan.
           <br />

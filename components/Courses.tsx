@@ -25,7 +25,7 @@ const CourseCard = ({ level, subjects, index }: CourseCardProps) => {
       transition={{ duration: 0.6, delay: index * 0.2 }}
       viewport={{ once: true }}
       whileHover={{ y: -10, boxShadow: '0 20px 40px rgba(0,180,216,0.1)' }}
-      className={`border-2 ${colors.border} rounded-xl p-8 bg-white hover:shadow-xl transition-all`}
+      className={`border-2 ${colors.border} rounded-xl p-6 md:p-8 bg-white hover:shadow-xl transition-all`}
     >
       {/* Badge */}
       <div className={`${colors.badge} w-fit px-4 py-2 rounded-full text-sm font-semibold mb-6`}>
@@ -102,7 +102,7 @@ export default function Courses() {
         </motion.div>
 
         {/* Course cards grid */}
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-3 gap-6 md:gap-8">
           {coursesData.map((course, index) => (
             <CourseCard
               key={course.level}

@@ -15,7 +15,7 @@ const Feature = ({ icon, title, description, index }: FeatureProps) => (
     whileInView={{ opacity: 1, y: 0 }}
     transition={{ duration: 0.6, delay: index * 0.1 }}
     viewport={{ once: true }}
-    className="bg-white p-8 rounded-lg border border-gray-100 hover:shadow-lg transition-shadow"
+    className="bg-white p-6 md:p-8 rounded-lg border border-gray-100 hover:shadow-lg transition-shadow"
   >
     <div className="text-4xl mb-4">{icon}</div>
     <h3 className="text-xl font-bold text-navy mb-3">{title}</h3>
@@ -70,7 +70,7 @@ export default function WhyUs() {
           <h2 className="section-title">Why Choose Daarul Muslimaat?</h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-3 gap-6 md:gap-8">
           {features.map((feature, index) => (
             <Feature key={index} {...feature} index={index} />
           ))}
