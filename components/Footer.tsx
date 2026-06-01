@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 
 export default function Footer() {
@@ -26,10 +27,14 @@ export default function Footer() {
         >
           {/* Brand section */}
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 bg-cyan rounded-full flex items-center justify-center">
-                <span className="text-navy font-bold">DM</span>
-              </div>
+            <div className="flex items-center gap-3 mb-4">
+              <Image
+                src="/logo.png"
+                alt="Daarul Muslimaat Logo"
+                width={40}
+                height={40}
+                className="rounded-full"
+              />
               <span className="font-amiri font-bold text-lg">Daarul Muslimaat</span>
             </div>
             <p className="text-gray-300 mb-4">

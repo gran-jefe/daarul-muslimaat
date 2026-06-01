@@ -14,12 +14,24 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'https://daarul-muslimaat.com'),
   title: 'Daarul Muslimaat - Female Qur\'aan Institute',
   description: 'Learn the Qur\'aan with structured classes for Muslim females. Online Qur\'aan memorization, Tajweed, and Islamic studies.',
+  icons: {
+    icon: '/logo.png',
+  },
   openGraph: {
     title: 'Daarul Muslimaat - Female Qur\'aan Institute',
     description: 'Learn the Qur\'aan with structured classes for Muslim females.',
     type: 'website',
+    images: [
+      {
+        url: '/logo.png',
+        width: 512,
+        height: 512,
+        alt: 'Daarul Muslimaat Logo',
+      },
+    ],
   },
 };
 

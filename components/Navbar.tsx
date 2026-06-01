@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 
 export default function Navbar() {
@@ -34,11 +35,15 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-4 flex items-center justify-between">
         {/* Logo */}
-        <Link href="#" className="flex items-center gap-2">
-          <div className="w-10 h-10 bg-cyan rounded-full flex items-center justify-center">
-            <span className="text-navy font-bold text-sm">DM</span>
-          </div>
-          <span className="font-amiri font-bold text-navy hidden sm:inline">Daarul Muslimaat</span>
+        <Link href="#home" className="flex items-center gap-3 hover:opacity-80 transition-opacity">
+          <Image
+            src="/logo.png"
+            alt="Daarul Muslimaat Logo"
+            width={40}
+            height={40}
+            className="rounded-full"
+          />
+          <span className="font-amiri font-bold text-navy hidden sm:inline text-sm md:text-base">Daarul Muslimaat</span>
         </Link>
 
         {/* Nav Links - Hidden on mobile */}
