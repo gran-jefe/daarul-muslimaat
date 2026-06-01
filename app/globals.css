@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-gray-900;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-amiri);
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-16 md:py-24 px-4 md:px-8;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-navy mb-4;
+  }
+
+  .cta-button {
+    @apply px-6 py-3 rounded-lg font-semibold transition-all duration-300;
+  }
+
+  .cta-primary {
+    @apply cta-button bg-cyan text-white hover:bg-blue-500 hover:shadow-lg;
+  }
+
+  .cta-secondary {
+    @apply cta-button border-2 border-cyan text-cyan hover:bg-cyan hover:text-white;
+  }
+
+  .cta-whatsapp {
+    @apply cta-button bg-green-500 text-white hover:bg-green-600 hover:shadow-lg;
+  }
+
+  .glass-effect {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+
+  .islamic-border {
+    @apply border-gold border;
+  }
+}
+
+@layer utilities {
+  .pattern-bg {
+    background-image:
+      radial-gradient(circle at 20% 50%, rgba(0, 180, 216, 0.05) 0%, transparent 50%),
+      radial-gradient(circle at 80% 80%, rgba(201, 168, 76, 0.05) 0%, transparent 50%);
+  }
+
+  .gradient-navy-to-black {
+    background: linear-gradient(135deg, #0D1B2A 0%, #000814 100%);
+  }
+}
